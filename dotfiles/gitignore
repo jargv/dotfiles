@@ -1,3 +1,6 @@
 .DS_Store
 Session.vim
 .lvimrc
+
+**/.claude/settings.local.json
+claude/skills/.trash/

@@ -25,6 +25,7 @@ mkdir -p $HOME/.claude
 for sub in commands skills; do
   ln -snf $dir/claude/$sub $HOME/.claude/$sub
 done
+ln -snf $dir/claude/CLAUDE.md $HOME/.claude/CLAUDE.md
 
 # PI setup
 mkdir -p $HOME/.pi/agent
